@@ -5,6 +5,38 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    '3ec0022ec3959750eb78961d050131a1': {
+                        table: 'sys_security_acl'
+                        id: '3ec0022ec3959750eb78961d050131a1'
+                    }
+                    '43c0022ec3959750eb78961d050131f3': {
+                        table: 'sys_security_acl'
+                        id: '43c0022ec3959750eb78961d050131f3'
+                    }
+                    '6ac0022ec3959750eb78961d05013113': {
+                        table: 'sys_security_acl'
+                        id: '6ac0022ec3959750eb78961d05013113'
+                    }
+                    '76c0022ec3959750eb78961d05013166': {
+                        table: 'sys_security_acl'
+                        id: '76c0022ec3959750eb78961d05013166'
+                    }
+                    '8fc0022ec3959750eb78961d050131fc': {
+                        table: 'sys_security_acl'
+                        id: '8fc0022ec3959750eb78961d050131fc'
+                    }
+                    a2c0ceeac3959750eb78961d050131b1: {
+                        table: 'sys_security_acl'
+                        id: 'a2c0ceeac3959750eb78961d050131b1'
+                    }
+                    b6c0022ec3959750eb78961d050131ab: {
+                        table: 'sys_security_acl'
+                        id: 'b6c0022ec3959750eb78961d050131ab'
+                    }
+                    bec0022ec3959750eb78961d0501315c: {
+                        table: 'sys_security_acl'
+                        id: 'bec0022ec3959750eb78961d0501315c'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: '8f43a1da690446efa61e53997d84735b'
@@ -26,6 +58,21 @@ declare global {
                                     name: 'x_2226902_nasaq2.user'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '1051d51301f1406b9a77d5cf44faf4f5'
+                        key: {
+                            name: 'x_2226902_nasaq2_nasaq2_table1'
+                            element: 'mariam_field'
+                        }
+                    },
+                    {
+                        table: 'ua_table_licensing_config'
+                        id: '254694419d0b4cf8a308bd42547edfec'
+                        key: {
+                            name: 'x_2226902_nasaq2_nasaq2_table1'
                         }
                     },
                     {
@@ -191,6 +238,15 @@ declare global {
                                     name: 'x_2226902_nasaq2.user'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'd014d921814246b0975bb29fc821e2dd'
+                        key: {
+                            name: 'x_2226902_nasaq2_nasaq2_table1'
+                            element: 'mariam_field'
+                            language: 'en'
                         }
                     },
                     {

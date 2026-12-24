@@ -15,12 +15,7 @@ export const x_2226902_nasaq2_nasaq2_table1 = Table({
     attributes: {
         enforce_dot_walk_cross_scope_access: true,
     },
-    label: [
-        {
-            label: 'Nasaq2 Table1',
-            plural: 'Nasaq2 Table1 s',
-        },
-    ],
+    label: 'Nasaq2 Table1',
     name: 'x_2226902_nasaq2_nasaq2_table1',
     schema: {
         number: StringColumn({
@@ -30,5 +25,15 @@ export const x_2226902_nasaq2_nasaq2_table1 = Table({
             default: 'javascript:global.getNextObjNumberPadded();',
             maxLength: 40,
         }),
+        mariam_field: StringColumn({
+            label: [
+                {
+                    label: 'mariam field',
+                    plural: '',
+                },
+            ],
+            maxLength: 40,
+        }),
     },
+    dbObjectId: true,
 })
