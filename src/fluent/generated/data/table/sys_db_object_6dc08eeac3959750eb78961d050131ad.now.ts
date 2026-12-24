@@ -26,9 +26,30 @@ export const x_2226902_nasaq2_nasaq2_table1 = Table({
             maxLength: 40,
         }),
         mariam_field: StringColumn({
+            label: 'mariam field',
+            maxLength: 40,
+        }),
+        toqa3: StringColumn({
             label: [
                 {
-                    label: 'mariam field',
+                    label: 'Toqa3',
+                    plural: '',
+                },
+            ],
+            maxLength: 40,
+        }),
+        toqa2: StringColumn({
+            label: [
+                {
+                    label: 'Toqa2',
+                    plural: '',
+                },
+            ],
+            maxLength: 40,
+        }),
+        toqa: StringColumn({
+            label: [
+                {
                     plural: '',
                 },
             ],

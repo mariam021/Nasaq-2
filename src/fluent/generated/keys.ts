@@ -62,6 +62,14 @@ declare global {
                     },
                     {
                         table: 'sys_dictionary'
+                        id: '0f7da1fd8b54449386bdd367a7a0e8c0'
+                        key: {
+                            name: 'x_2226902_nasaq2_nasaq2_table1'
+                            element: 'toqa'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
                         id: '1051d51301f1406b9a77d5cf44faf4f5'
                         key: {
                             name: 'x_2226902_nasaq2_nasaq2_table1'
@@ -69,10 +77,27 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_documentation'
+                        id: '19f87fb10ad140a0bb0f9cd1e159bef9'
+                        key: {
+                            name: 'x_2226902_nasaq2_nasaq2_table1'
+                            element: 'toqa2'
+                            language: 'en'
+                        }
+                    },
+                    {
                         table: 'ua_table_licensing_config'
                         id: '254694419d0b4cf8a308bd42547edfec'
                         key: {
                             name: 'x_2226902_nasaq2_nasaq2_table1'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: '25855b3c306b49ab80c1c5edac407270'
+                        key: {
+                            name: 'x_2226902_nasaq2_nasaq2_table1'
+                            element: 'toqa3'
                         }
                     },
                     {
@@ -144,6 +169,15 @@ declare global {
                                     name: 'x_2226902_nasaq2.admin'
                                 }
                             }
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: '5ff791d50f8045e294512a59e4fc6e99'
+                        key: {
+                            name: 'x_2226902_nasaq2_nasaq2_table1'
+                            element: 'toqa3'
+                            language: 'en'
                         }
                     },
                     {
@@ -246,6 +280,23 @@ declare global {
                         key: {
                             name: 'x_2226902_nasaq2_nasaq2_table1'
                             element: 'mariam_field'
+                            language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_dictionary'
+                        id: 'e5d009a6c74a4fb999bd9689390d0e19'
+                        key: {
+                            name: 'x_2226902_nasaq2_nasaq2_table1'
+                            element: 'toqa2'
+                        }
+                    },
+                    {
+                        table: 'sys_documentation'
+                        id: 'ec1311ba306d4627a078dd87a4e15bc1'
+                        key: {
+                            name: 'x_2226902_nasaq2_nasaq2_table1'
+                            element: 'toqa'
                             language: 'en'
                         }
                     },
